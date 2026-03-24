@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  padding: 20px;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 10px;
+  height: auto;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  color: white;
+}
+
+.overlay h1 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* ABOUT */
+.about {
+  padding: 20px;
+  text-align: center;
+}
+
+.about h2 {
+  margin-bottom: 10px;
+}
+
+.socials {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* PROJECTS */
+.projects {
+  padding: 20px;
+}
+
+.projects h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card-img {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+/* Colors */
+.purple { background: #7b6cf6; }
+.orange { background: #e48b2c; }
+.green { background: rgb(11, 179, 11); }
+.red { background: rgb(192, 11, 11); }
+.pink { background: rgb(243, 149, 243); }
+.purple{ background: rgb(106, 15, 211); }
+
+.card-body {
+  padding: 15px;
+}
+
+/* CONTACT */
+.contact {
+  background: #0b7c86;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.contact img {
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+
+
+@media (max-width: 768px) {
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero-content {
+    align-items: center;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+}
